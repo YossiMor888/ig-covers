@@ -111,6 +111,54 @@ def queue_item(i, r, video_url, caption, covers):
     return item
 
 
+# Per-post UTM tag on the Facebook link (cover-builder Phase 5.1, plan approved by Yossi
+# 2026-11-27). The property link line in fb_text gets
+#   ?utm_source=facebook&utm_medium=autopost&utm_campaign=p-xxxx-xxxx&utm_content=c-xxxx-xxxx
+# p- = first 8 hex chars of the property id, c- = the cover's sha8 from its file name, or
+# "none" when the post has no approved cover (the comparison group, Yossi 2026-11-27). The hex is
+# split 4-4 so no tag can hold a run of 6-8 digits: scenario 9705361 blocks any text matching
+# (^|\D)\d{6,8}(\D|$) as a possible price. Only a line that equals the property link exactly is
+# tagged; if that line is not found exactly once, fb_text stays as it was.
+import urllib.parse  # noqa: E402 (Phase 5.1 section)
+
+FB_UTM = "utm_source=facebook&utm_medium=autopost"
+_HEX8 = re.compile(r"^[0-9a-f]{8}$")
+
+
+def _split4(h):
+    return h[:4] + "-" + h[4:8]
+
+
+def cover_tag(cover_url):
+    if not cover_url:
+        return "none"
+    parts = os.path.basename(cover_url).split(".")
+    if len(parts) == 3 and parts[2] == "jpg" and _HEX8.match(parts[1]):
+        return "c-" + _split4(parts[1])
+    return "none"
+
+
+def fb_utm_query(pid, cover_url):
+    return (FB_UTM + "&utm_campaign=p-" + _split4(pid[:8]) + "&utm_content=" + cover_tag(cover_url))
+
+
+def tag_fb_link(text, url, pid, cover_url):
+    link = urllib.parse.unquote(url)
+    lines = text.split("\n")
+    hits = [k for k, ln in enumerate(lines) if ln.strip() == link]
+    if len(hits) != 1:
+        return text
+    lines[hits[0]] = link + ("&" if "?" in link else "?") + fb_utm_query(pid, cover_url)
+    return "\n".join(lines)
+
+
+def utm_tag_item(item):
+    if item.get("fb_text"):
+        item = dict(item, fb_text=tag_fb_link(item["fb_text"], item["url"], item["id"],
+                                             item.get("cover_url")))
+    return item
+
+
 def run(cmd):
     p = subprocess.run(cmd, capture_output=True, text=True)
     if p.returncode != 0:
@@ -334,7 +382,7 @@ def main():
     # The Make scenario rotates through this list only, so a property without a ready video
     # is skipped instead of costing the day its Reel (Yossi approved 2026-11-18).
     with open(os.path.join(recdir, "queue.json"), "w", encoding="utf-8") as f:
-        json.dump({"items": queue}, f, ensure_ascii=False, indent=1)
+        json.dump({"items": [utm_tag_item(x) for x in queue]}, f, ensure_ascii=False, indent=1)
     print(f"built {built}  kept {kept}  no_video {novideo}  unavailable {failed}  queue {len(queue)}",
           file=sys.stderr)
 
