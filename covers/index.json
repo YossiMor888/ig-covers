@@ -197,6 +197,50 @@
     "bytes": 227149,
     "icc": "sRGB built-in"
    }
+  },
+  "b22565661f9c725194f6ee6445de479c": {
+   "file": "b22565661f9c725194f6ee6445de479c.f1949a57.jpg",
+   "sha256": "f1949a576b263e087e2fe863895ce366af51a2b90c0ea76f614b0222cc2a7f1b",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/b22565661f9c725194f6ee6445de479c.f1949a57.jpg",
+   "processing_id": "4035c3306cb5d0d84936b4fb",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%93%d7%99%d7%a8%d7%aa-5-%d7%97%d7%93%d7%a8%d7%99%d7%9d-%d7%a2%d7%9d-%d7%9e%d7%9e%d7%93/",
+   "hook": "דירת 5 חדרים מוארת ומרווחת",
+   "hook_approved_at": "2026-12-01T12:37:20",
+   "cover_approved_by": "Yossi",
+   "staged_at": "2026-12-01T12:50:43",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 401062,
+    "icc": "sRGB built-in"
+   }
+  },
+  "f17c1e5f632938a4308b0bbb771566c8": {
+   "file": "f17c1e5f632938a4308b0bbb771566c8.7ebdf409.jpg",
+   "sha256": "7ebdf409377ccb6e934cf33d4744ff9eff9c959e01b9670eaa029dd63cf7e84a",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/f17c1e5f632938a4308b0bbb771566c8.7ebdf409.jpg",
+   "processing_id": "5981d911145c83182f49bd5d",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%93%d7%99%d7%a8%d7%aa-%d7%92%d7%9f-5-%d7%97%d7%93%d7%a8%d7%99%d7%9d-%d7%9e%d7%95%d7%a9%d7%a7%d7%a2%d7%aa-%d7%92%d7%99%d7%a0%d7%94-%d7%a2%d7%a0%d7%a7%d7%99%d7%aa/",
+   "hook": "בפרויקט יוקרתי של אפרידר",
+   "hook_approved_at": "2026-12-01T12:38:20",
+   "cover_approved_by": "Yossi",
+   "staged_at": "2026-12-01T12:50:43",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 252865,
+    "icc": "sRGB built-in"
+   }
   }
  }
 }
