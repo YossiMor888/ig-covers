@@ -483,6 +483,28 @@
      }
     }
    }
+  },
+  "c6c9766a05be42c46a4ed340524f0929": {
+   "file": "c6c9766a05be42c46a4ed340524f0929.f2174e1c.jpg",
+   "sha256": "f2174e1c5ace590055151b7629e4d15866184e84177da58f724ffdc237daf248",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/c6c9766a05be42c46a4ed340524f0929.f2174e1c.jpg",
+   "processing_id": "4ae59c280a53165ed1e831b4",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%93%d7%95%d7%a4%d7%9c%d7%a7%d7%a1-%d7%92%d7%92-5-%d7%97%d7%93%d7%a8%d7%99%d7%9d-%d7%a7%d7%95-%d7%a8%d7%90%d7%a9%d7%95%d7%9f-%d7%9c%d7%99%d7%a2%d7%a8/",
+   "hook": "קו ראשון ליער",
+   "hook_approved_at": "2026-12-01T12:52:31",
+   "cover_approved_by": "Yossi",
+   "staged_at": "2026-12-13T20:14:29",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 211217,
+    "icc": "sRGB built-in"
+   }
   }
  }
 }
