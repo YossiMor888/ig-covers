@@ -387,5 +387,119 @@ def main():
           file=sys.stderr)
 
 
+# Hook rotation (HOOK_ROTATION_PLAN.md, approved by Yossi 2026-12-13) - NEW section; main() and the
+# functions above are unchanged. After main() writes queue.json, each item that has an approved B
+# cover in covers/index.json ("variants": {"B": ...}) gets A or B as its cover_url:
+#   k = DDD + 19 (the same number the Make scenario 9731204 uses: item ((DDD+19) % n) + 1 today)
+#   cycle = the round of the queue in which the item posts next (k // n, +1 if already passed today)
+#   variant = B when (cycle + parity of the property id's first 8 hex) is odd, else A
+# so each property alternates A/B between rounds and half the properties start on B (counterbalance).
+# The FB link's utm_content is switched to the chosen cover's tag. reels/post_plan.json logs which
+# item and which variant the Instagram scenario will post today. HOOK_ROTATION=off disables it all;
+# HOOK_ROTATION_DDD / HOOK_ROTATION_DATE pin the day for a dry run.
+import datetime as _dt  # noqa: E402 (hook rotation section)
+
+ROTATION_OFFSET = 19  # must match the Make formula ((DDD + 19) % length) + 1
+
+
+def variant_covers(root=None):
+    """{pid: {"A": url, "B": url}} - only when BOTH files are present with their recorded sha256."""
+    root = root or HERE
+    path = os.path.join(root, "covers", "index.json")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            items = json.load(fh).get("items", {})
+    except (OSError, ValueError):
+        return {}
+
+    def ok(e):
+        f = os.path.join(root, "covers", os.path.basename(e.get("file") or ""))
+        if not e.get("file") or not os.path.isfile(f):
+            return False
+        with open(f, "rb") as fh:
+            return hashlib.sha256(fh.read()).hexdigest() == e.get("sha256")
+
+    out = {}
+    for pid, e in items.items():
+        b = (e.get("variants") or {}).get("B")
+        if b and ok(e) and ok(b):
+            out[pid] = {"A": e["cover_url"], "B": b["cover_url"]}
+    return out
+
+
+def today_ddd():
+    if os.environ.get("HOOK_ROTATION_DDD"):
+        ddd = int(os.environ["HOOK_ROTATION_DDD"])
+        return ddd, os.environ.get("HOOK_ROTATION_DATE", "ddd-%03d" % ddd)
+    try:
+        from zoneinfo import ZoneInfo
+        now = _dt.datetime.now(ZoneInfo("Asia/Jerusalem"))
+    except Exception:  # noqa - no tz database: Israel is UTC+2/+3, the posting date is the same
+        now = _dt.datetime.utcnow() + _dt.timedelta(hours=2)
+    return now.timetuple().tm_yday, now.strftime("%Y-%m-%d")
+
+
+def pick_variant(pid, pos, n, ddd):
+    k = ddd + ROTATION_OFFSET
+    cycle = k // n + (1 if pos < k % n else 0)
+    return "B" if (cycle + int(pid[:8], 16) % 2) % 2 else "A"
+
+
+def swap_utm_cover(fb_text, old_url, new_url):
+    old, new = "utm_content=" + cover_tag(old_url), "utm_content=" + cover_tag(new_url)
+    return fb_text.replace(old, new) if fb_text.count(old) == 1 else fb_text
+
+
+def rotate_items(items, variants, ddd):
+    n, out = len(items), []
+    for pos, it in enumerate(items):
+        v = variants.get(it["id"])
+        if v and it.get("cover_url") == v["A"]:
+            choice = pick_variant(it["id"], pos, n, ddd)
+            if choice == "B":
+                it = dict(it, cover_url=v["B"])
+                if it.get("fb_text"):
+                    it["fb_text"] = swap_utm_cover(it["fb_text"], v["A"], v["B"])
+            it = dict(it, variant=choice)
+        out.append(it)
+    return out
+
+
+def apply_hook_rotation(root=None):
+    if os.environ.get("HOOK_ROTATION", "").lower() == "off":
+        print("hook rotation: off", file=sys.stderr)
+        return None
+    root = root or HERE
+    qpath = os.path.join(root, "reels", "queue.json")
+    with open(qpath, encoding="utf-8") as f:
+        items = json.load(f)["items"]
+    if not items:
+        return None
+    variants = variant_covers(root)
+    ddd, date = today_ddd()
+    items = rotate_items(items, variants, ddd)
+    with open(qpath, "w", encoding="utf-8") as f:
+        json.dump({"items": items}, f, ensure_ascii=False, indent=1)
+    pos = (ddd + ROTATION_OFFSET) % len(items)
+    it = items[pos]
+    entry = {"ddd": ddd, "queue_len": len(items), "index": pos + 1, "id": it["id"],
+             "title": it.get("title"), "variant": it.get("variant", "A-only"),
+             "cover_url": it.get("cover_url")}
+    ppath = os.path.join(root, "reels", "post_plan.json")
+    try:
+        with open(ppath, encoding="utf-8") as f:
+            plan = json.load(f)
+    except (OSError, ValueError):
+        plan = {"note": "Instagram scenario 9731204 pick per day, written by make_reels.py (hook rotation)",
+                "days": {}}
+    plan["days"][date] = entry
+    with open(ppath, "w", encoding="utf-8") as f:
+        json.dump(plan, f, ensure_ascii=False, indent=1)
+    print(f"hook rotation: {len(variants)} with B, today #{pos + 1} {it['id'][:8]} -> {entry['variant']}",
+          file=sys.stderr)
+    return entry
+
+
 if __name__ == "__main__":
     main()
+    apply_hook_rotation()

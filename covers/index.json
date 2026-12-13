@@ -20,6 +20,28 @@
     "mode": "RGB",
     "bytes": 377703,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "1e69a4e6581cfe6462d14ef23958739c.d8f75c24.jpg",
+     "sha256": "d8f75c24fd6ab11221c52deda46c6e86b47890774915d1a9d1aff40d480e35c1",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/1e69a4e6581cfe6462d14ef23958739c.d8f75c24.jpg",
+     "hook": "מגרש גדול באלקנה עם נוף פתוח",
+     "candidate_id": "M4",
+     "hook_approved_at": "2026-12-13T17:20:24",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:46",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 378488,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "9ad22dde807442f480e2bcce59d9a716": {
@@ -42,6 +64,28 @@
     "mode": "RGB",
     "bytes": 205701,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "9ad22dde807442f480e2bcce59d9a716.41b926f9.jpg",
+     "sha256": "41b926f9be4eb2dd47f11032ce6b5652b2ae56078e0ec20dac73b7ff39ffb1df",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/9ad22dde807442f480e2bcce59d9a716.41b926f9.jpg",
+     "hook": "תדמיינו בית שקט ברחוב מבוקש באורנית",
+     "candidate_id": "M2",
+     "hook_approved_at": "2026-12-13T17:20:28",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:39",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 218604,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "9a08b1ef13737ff0764581275ed5ab6e": {
@@ -64,6 +108,28 @@
     "mode": "RGB",
     "bytes": 244671,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "9a08b1ef13737ff0764581275ed5ab6e.31d43849.jpg",
+     "sha256": "31d43849b3e3a82c605f9fc87d1438e259e6352ea2d2b253a5ed09b4a6fa8438",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/9a08b1ef13737ff0764581275ed5ab6e.31d43849.jpg",
+     "hook": "מרפסת שמש עורפית מזרחית",
+     "candidate_id": "M1",
+     "hook_approved_at": "2026-12-13T17:20:31",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:43",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 246200,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "9a9bfe10f70ad256a147c8fd1807940c": {
@@ -86,6 +152,28 @@
     "mode": "RGB",
     "bytes": 308319,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "9a9bfe10f70ad256a147c8fd1807940c.b85b3b44.jpg",
+     "sha256": "b85b3b44a12ae17cbd444a58fb0237b679a4078010450bbc353b5cf934fa162a",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/9a9bfe10f70ad256a147c8fd1807940c.b85b3b44.jpg",
+     "hook": "גינה צפונית של כ-50 מ\"ר",
+     "candidate_id": "M2",
+     "hook_approved_at": "2026-12-13T17:20:36",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:47",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 306455,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "a5ae0d9745efe7a57500adcee10ba53e": {
@@ -108,6 +196,28 @@
     "mode": "RGB",
     "bytes": 249793,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "a5ae0d9745efe7a57500adcee10ba53e.324c87e6.jpg",
+     "sha256": "324c87e622d8de57d711e78f72bb3bb31fc970b332cd7a2d5e894766c200f388",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/a5ae0d9745efe7a57500adcee10ba53e.324c87e6.jpg",
+     "hook": "בישוב השקט והמבוקש שערי תקווה",
+     "candidate_id": "P4",
+     "hook_approved_at": "2026-12-13T17:20:40",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:40",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 258354,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "eb55c9b5fc0f526b9168b24515eb7d81": {
@@ -130,6 +240,28 @@
     "mode": "RGB",
     "bytes": 420588,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "eb55c9b5fc0f526b9168b24515eb7d81.10e97869.jpg",
+     "sha256": "10e9786988f31bd20c32b53cc092d14bcec733ecef1eae2cc86a0dae45586f8c",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/eb55c9b5fc0f526b9168b24515eb7d81.10e97869.jpg",
+     "hook": "סלון ענק עם יציאה רחבה לגינה מטופחת",
+     "candidate_id": "P13",
+     "hook_approved_at": "2026-12-13T17:20:44",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:47",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 422837,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "4d3a608a129e21261ec700891412e80d": {
@@ -152,6 +284,28 @@
     "mode": "RGB",
     "bytes": 282778,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "4d3a608a129e21261ec700891412e80d.bac662b2.jpg",
+     "sha256": "bac662b29860740e3cc0bdc53acfbbd9ab5ff30afb0209420582db1f3cd26733",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/4d3a608a129e21261ec700891412e80d.bac662b2.jpg",
+     "hook": "מרפסת שמש ענקית של כ-44 מ\"ר",
+     "candidate_id": "M1",
+     "hook_approved_at": "2026-12-13T17:20:48",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:41",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 279054,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "7c9cc1c98614cf2f2990005334581d11": {
@@ -174,6 +328,28 @@
     "mode": "RGB",
     "bytes": 187732,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "7c9cc1c98614cf2f2990005334581d11.aca9ca64.jpg",
+     "sha256": "aca9ca640828839e94566c0bb364f2233525285d9d035e70b5fad39df950c2be",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/7c9cc1c98614cf2f2990005334581d11.aca9ca64.jpg",
+     "hook": "דירה עם חניה חיצונית בראש העין",
+     "candidate_id": "M2",
+     "hook_approved_at": "2026-12-13T17:20:52",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:45",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 176851,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "6c50ae16fc93816a8fd1f452a9c675fc": {
@@ -196,6 +372,28 @@
     "mode": "RGB",
     "bytes": 227149,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "6c50ae16fc93816a8fd1f452a9c675fc.841a9072.jpg",
+     "sha256": "841a9072ac34f5a26d6704d6c06c356f7ef2ee53c7a9337c3478dff935ffa5c4",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/6c50ae16fc93816a8fd1f452a9c675fc.841a9072.jpg",
+     "hook": "גינה גדולה עם 2 יציאות",
+     "candidate_id": "M2",
+     "hook_approved_at": "2026-12-13T17:20:55",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:44",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 228879,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "b22565661f9c725194f6ee6445de479c": {
@@ -218,6 +416,28 @@
     "mode": "RGB",
     "bytes": 401062,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "b22565661f9c725194f6ee6445de479c.e3877644.jpg",
+     "sha256": "e3877644673a986911eddcaf4ab58754288ac6bb89448c5cba29fbe6e173fbb1",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/b22565661f9c725194f6ee6445de479c.e3877644.jpg",
+     "hook": "שכונה כפרית שקטה ורגועה",
+     "candidate_id": "P1",
+     "hook_approved_at": "2026-12-13T17:20:58",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:40",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 401480,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   },
   "f17c1e5f632938a4308b0bbb771566c8": {
@@ -240,6 +460,28 @@
     "mode": "RGB",
     "bytes": 252865,
     "icc": "sRGB built-in"
+   },
+   "variants": {
+    "B": {
+     "file": "f17c1e5f632938a4308b0bbb771566c8.107b8b42.jpg",
+     "sha256": "107b8b4275ea172a554339cf6664bc9ff6ae65e807cb2b719bd21938af9410ef",
+     "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/f17c1e5f632938a4308b0bbb771566c8.107b8b42.jpg",
+     "hook": "דירת גן בפרויקט יוקרתי",
+     "candidate_id": "M4",
+     "hook_approved_at": "2026-12-13T17:21:02",
+     "cover_approved_by": "Yossi",
+     "staged_at": "2026-12-13T17:33:42",
+     "jpeg": {
+      "format": "JPEG",
+      "size": [
+       1080,
+       1920
+      ],
+      "mode": "RGB",
+      "bytes": 246523,
+      "icc": "sRGB built-in"
+     }
+    }
    }
   }
  }
