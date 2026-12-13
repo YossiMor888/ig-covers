@@ -505,6 +505,116 @@
     "bytes": 211217,
     "icc": "sRGB built-in"
    }
+  },
+  "8fbb396408d98dd06d4ba1f7e06c1f83": {
+   "file": "8fbb396408d98dd06d4ba1f7e06c1f83.4a133864.jpg",
+   "sha256": "4a133864807bd58d1277a9a973ab8297ff5581ab6f42dc23c9150d5a3d9a955f",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/8fbb396408d98dd06d4ba1f7e06c1f83.4a133864.jpg",
+   "processing_id": "95739b6572aff0e5a2882fa6",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%9c%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%91%d7%99%d7%aa-%d7%a0%d7%93%d7%99%d7%a8/",
+   "hook": "בית פרטי עם 7 חדרים",
+   "hook_approved_at": "2026-12-13T20:18:21",
+   "cover_approved_by": "autopilot (Yossi standing approval 2026-12-13)",
+   "staged_at": "2026-12-13T20:27:17",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 235142,
+    "icc": "sRGB built-in"
+   }
+  },
+  "622ee9120d18955f06873eaedaa9baaf": {
+   "file": "622ee9120d18955f06873eaedaa9baaf.0229fb42.jpg",
+   "sha256": "0229fb42f3a6501a2ed8efb144b2ee6c45768e6fef8bd5f6df2875ed76a6c2a1",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/622ee9120d18955f06873eaedaa9baaf.0229fb42.jpg",
+   "processing_id": "98d55da45bf103f4941cb875",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%9c%d7%9e%d7%9b%d7%99%d7%a8%d7%94-%d7%91%d7%90%d7%95%d7%a8%d7%a0%d7%99%d7%aa-2/",
+   "hook": "דמיינו גינה מטופחת הפונה ליער",
+   "hook_approved_at": "2026-12-13T20:18:21",
+   "cover_approved_by": "autopilot (Yossi standing approval 2026-12-13)",
+   "staged_at": "2026-12-13T20:27:17",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 338203,
+    "icc": "sRGB built-in"
+   }
+  },
+  "bfd562d7ff9a9d83bd1ba8b1a025d849": {
+   "file": "bfd562d7ff9a9d83bd1ba8b1a025d849.b1dcae84.jpg",
+   "sha256": "b1dcae84118a9ee9b35a7690e90773224f7345731d93199579030d8306b152de",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/bfd562d7ff9a9d83bd1ba8b1a025d849.b1dcae84.jpg",
+   "processing_id": "224de717a9cee963f55fa6c5",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%93%d7%99%d7%a8%d7%aa-5-%d7%97%d7%93%d7%a8%d7%99%d7%9d-2-%d7%97%d7%a0%d7%99%d7%95%d7%aa-%d7%a0%d7%a4%d7%a8%d7%93%d7%95%d7%aa-%d7%9e%d7%97%d7%a1%d7%9f/",
+   "hook": "כ-127 מ\"ר בנוי עם מרפסת למזרח",
+   "hook_approved_at": "2026-12-13T20:18:21",
+   "cover_approved_by": "autopilot (Yossi standing approval 2026-12-13)",
+   "staged_at": "2026-12-13T20:27:17",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 233052,
+    "icc": "sRGB built-in"
+   }
+  },
+  "4b0d683edaa20e2b1e5f494c8d3a23ae": {
+   "file": "4b0d683edaa20e2b1e5f494c8d3a23ae.a0213112.jpg",
+   "sha256": "a02131128935f00fd227733b4e89a90a4cf1b1386cfee09f08f6ce770ad4f762",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/4b0d683edaa20e2b1e5f494c8d3a23ae.a0213112.jpg",
+   "processing_id": "9a75157dac5c529175a5f7d2",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%93%d7%99%d7%a8%d7%aa-5-%d7%9e%d7%95%d7%a9%d7%a7%d7%a2%d7%aa-%d7%a0%d7%95%d7%a3-%d7%a4%d7%aa%d7%95%d7%97/",
+   "hook": "מושקעת נוף פתוח",
+   "hook_approved_at": "2026-12-13T20:18:21",
+   "cover_approved_by": "autopilot (Yossi standing approval 2026-12-13)",
+   "staged_at": "2026-12-13T20:27:17",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 385907,
+    "icc": "sRGB built-in"
+   }
+  },
+  "8034c2cdb89e538e50aab2f05239930e": {
+   "file": "8034c2cdb89e538e50aab2f05239930e.79eb32c1.jpg",
+   "sha256": "79eb32c1a0ff08d38957f1d605e95cefafdcec603b44551dc456cdbbd8640bbe",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/8034c2cdb89e538e50aab2f05239930e.79eb32c1.jpg",
+   "processing_id": "3b77a753917c2bcbf2478d19",
+   "design": "v3",
+   "listing_url": "https://yossimor.com/property/%d7%93%d7%99%d7%a8%d7%aa-5-%d7%97%d7%93%d7%a8%d7%9d-%d7%a0%d7%95%d7%a3-%d7%a4%d7%aa%d7%95%d7%97-%d7%9e%d7%9c%d7%90-%d7%9c%d7%9e%d7%99%d7%a9%d7%95%d7%a8-%d7%94%d7%97%d7%95%d7%a3/",
+   "hook": "נוף פתוח מלא למישור החוף",
+   "hook_approved_at": "2026-12-13T20:18:21",
+   "cover_approved_by": "autopilot (Yossi standing approval 2026-12-13)",
+   "staged_at": "2026-12-13T20:27:17",
+   "jpeg": {
+    "format": "JPEG",
+    "size": [
+     1080,
+     1920
+    ],
+    "mode": "RGB",
+    "bytes": 423719,
+    "icc": "sRGB built-in"
+   }
   }
  }
 }
