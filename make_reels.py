@@ -500,6 +500,71 @@ def apply_hook_rotation(root=None):
     return entry
 
 
+# TikTok caption (TIKTOK_PLAN.md phase 1, approved by Yossi 2026-12-14) - NEW section; nothing above
+# changes. Each queue item gets `tiktok_caption`, built only from its own Instagram caption (which is
+# already the site copy verbatim with no price), so no fact is written or rewritten here:
+#   - the opening line ("במבט מהיר: ...") and up to 4 more non-empty lines of the body, cut at a line
+#   - no phone numbers, no links, no 6-8 digit runs (possible price) - such a line is dropped whole
+#   - hashtags: #נדלן #ראשהעין #דירהלמכירה #יוסימור + the city tag from the IG caption (deduplicated)
+#   - closing: "פרטים בלינק שבפרופיל" (phones and WhatsApp live in the TikTok bio, his choice)
+# TIKTOK_CAPTION=off disables it. The item is left without the field when the IG caption can't be parsed.
+TT_FIXED_TAGS = ["#נדלן", "#ראשהעין", "#דירהלמכירה", "#יוסימור"]
+TT_IG_FIXED = {"#נדלן", "#נכסיםלמכירה", "#יוסימורנדלן"}
+TT_CLOSING = "פרטים בלינק שבפרופיל"
+TT_BODY_LINES = 5
+TT_MAX = 2200
+_TT_PHONE = re.compile(r"(?<!\d)0\d{1,2}[-\s]?\d{3}[-\s]?\d{4}(?!\d)|(?<!\d)\+?972")
+_TT_LINK = re.compile(r"https?://|www\.|\.com\b|\.co\.il\b", re.I)
+_TT_PRICE = re.compile(r"(^|\D)\d{6,8}(\D|$)|₪|ש\"ח|שח\b|מיליון|אלף")
+_TT_TAGLINE = re.compile(r"^#\S+(\s+#\S+)+$")
+
+
+def _tt_line_ok(line):
+    return not (_TT_PHONE.search(line) or _TT_LINK.search(line) or _TT_PRICE.search(line))
+
+
+def tiktok_caption(ig_caption):
+    """TikTok caption from the item's IG caption, or None if the IG caption has no hashtag line."""
+    lines = (ig_caption or "").split("\n")
+    tag_idx = next((k for k, l in enumerate(lines) if _TT_TAGLINE.match(l.strip())), None)
+    if tag_idx is None:
+        return None
+    ig_tags = lines[tag_idx].split()
+    city = [t for t in ig_tags if t not in TT_IG_FIXED and not t.endswith("למכירה")]
+    tags = list(dict.fromkeys(TT_FIXED_TAGS + city[:1]))
+    body = [l.strip() for l in lines[:tag_idx] if l.strip()]
+    body = [l for l in body if _tt_line_ok(l)][:TT_BODY_LINES]
+    if not body:
+        return None
+    text = body[0] + ("\n\n" + "\n".join(body[1:]) if len(body) > 1 else "")
+    tail = "\n\n" + " ".join(tags) + "\n\n" + TT_CLOSING
+    while len(text) + len(tail) > TT_MAX and "\n" in text:
+        text = text.rsplit("\n", 1)[0].rstrip()
+    return text + tail
+
+
+def apply_tiktok_captions(root=None):
+    if os.environ.get("TIKTOK_CAPTION", "").lower() == "off":
+        print("tiktok caption: off", file=sys.stderr)
+        return 0
+    qpath = os.path.join(root or HERE, "reels", "queue.json")
+    with open(qpath, encoding="utf-8") as f:
+        items = json.load(f)["items"]
+    done = 0
+    for it in items:
+        cap = tiktok_caption(it.get("caption"))
+        if cap:
+            it["tiktok_caption"] = cap
+            done += 1
+        else:
+            it.pop("tiktok_caption", None)
+    with open(qpath, "w", encoding="utf-8") as f:
+        json.dump({"items": items}, f, ensure_ascii=False, indent=1)
+    print(f"tiktok caption: {done}/{len(items)}", file=sys.stderr)
+    return done
+
+
 if __name__ == "__main__":
     main()
     apply_hook_rotation()
+    apply_tiktok_captions()
