@@ -506,11 +506,11 @@ def apply_hook_rotation(root=None):
 #   - the opening line ("במבט מהיר: ...") and up to 4 more non-empty lines of the body, cut at a line
 #   - no phone numbers, no links, no 6-8 digit runs (possible price) - such a line is dropped whole
 #   - hashtags: #נדלן #ראשהעין #דירהלמכירה #יוסימור + the city tag from the IG caption (deduplicated)
-#   - closing: "פרטים בלינק שבפרופיל" (phones and WhatsApp live in the TikTok bio, his choice)
+#   - closing: "מספר הוואטסאפ בפרופיל" (changed 2026-12-14: no clickable link field under 1,000 followers; phone is in the bio)
 # TIKTOK_CAPTION=off disables it. The item is left without the field when the IG caption can't be parsed.
 TT_FIXED_TAGS = ["#נדלן", "#ראשהעין", "#דירהלמכירה", "#יוסימור"]
 TT_IG_FIXED = {"#נדלן", "#נכסיםלמכירה", "#יוסימורנדלן"}
-TT_CLOSING = "פרטים בלינק שבפרופיל"
+TT_CLOSING = "מספר הוואטסאפ בפרופיל"
 TT_BODY_LINES = 5
 TT_MAX = 2200
 _TT_PHONE = re.compile(r"(?<!\d)0\d{1,2}[-\s]?\d{3}[-\s]?\d{4}(?!\d)|(?<!\d)\+?972")
