@@ -171,6 +171,15 @@
    "title": "בית מיוחד למכירה באורנית",
    "variant": "A-only",
    "cover_url": null
+  },
+  "2027-01-02": {
+   "ddd": 2,
+   "queue_len": 30,
+   "index": 22,
+   "id": "c6c9766a05be42c46a4ed340524f0929",
+   "title": "דופלקס גג 5 חדרים קו ראשון ליער !!!",
+   "variant": "A-only",
+   "cover_url": "https://raw.githubusercontent.com/YossiMor888/ig-covers/main/covers/c6c9766a05be42c46a4ed340524f0929.f2174e1c.jpg"
   }
  }
 }
